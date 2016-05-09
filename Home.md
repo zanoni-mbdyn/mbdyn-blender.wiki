@@ -84,6 +84,7 @@ NOTE: this changelog has been added upon the release of version 1.3
 - Ability to import all elements of a ceirtain type together
 - Operator to load cross-section profiles for rod and beam elements
 - Wiki page with tutorials
+- Input [MBDyn](https://www.mbdyn.org) files for tutorials models in tests/ directory
 
 ### Changed
 - Re-written animation function
