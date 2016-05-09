@@ -1,4 +1,4 @@
-Welcome to the **mbdyn-blender-devel** wiki!  
+Welcome to the **mbdyn-blender** wiki!  
 
 **mbdyn-blender** is a [Blender](http://www.blender.org/) add-on, written in
 Python, that allows to import the output of the
