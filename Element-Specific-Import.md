@@ -5,6 +5,6 @@ these specific features are (or will!) be explained in detail.
 
 * [Beams](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Beams)
 * [Shells](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Shells)
-* [Rod Joints](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rods-Joints)
+* [Rod Joints](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rod-Joints)
 
   [1]: https://www.mbdyn.org/
