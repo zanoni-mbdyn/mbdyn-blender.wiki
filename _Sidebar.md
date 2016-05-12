@@ -3,4 +3,4 @@
 * [Basic Usage](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Basic-Usage)
 * [Elements Import](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Element_Specific_Import)
 * [Plotting](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Plotting)
-* [Tutorials](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Tutorials)
+* [Tutorials](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Tutorials)
