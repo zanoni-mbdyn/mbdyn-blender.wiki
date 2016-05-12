@@ -79,7 +79,7 @@ objects associated with the nodes the beam element connects.
   [1]: https://www.blender.org/
   [2]: https://www.blender.org/manual/modeling/curves/introduction.html
   [3]: https://www.mbdyn.org/
-  [4]: https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Tutorial-2-Helicopter-Blade-Flapping-Analysis 
+  [4]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Tutorial-2-Helicopter-Blade-Flapping-Analysis 
   [5]: https://www.blender.org/manual/modeling/curves/introduction.html#curve-properties
   [beampan]: images/elements/beam_data_panel.png "beam panel in data properties"
   [group]: images/elements/beam_group.png "beam group in scene outline"
