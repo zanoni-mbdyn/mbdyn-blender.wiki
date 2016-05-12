@@ -1,4 +1,4 @@
-* [Home](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki)
+* [Home](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki)
 * [Installation](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Installation)
 * [Basic Usage](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Basic-Usage)
 * [Elements Import](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Element_Specific_Import)
