@@ -3,8 +3,8 @@ intended to ease the process of building a custom 3D visualization. Furthermore,
 a set of specific tools is made available for the same reason. In this pages
 these specific features are (or will!) be explained in detail.
 
-* [Beams](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Beams)
-* [Shells](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Shells)
-* [Rod Joints](https://github.com/zanoni-mbdyn/mbdyn-blender-devel/wiki/Rods)
+* [Beams](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Beams)
+* [Shells](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Shells)
+* [Rod Joints](https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rods)
 
   [1]: https://www.mbdyn.org/
