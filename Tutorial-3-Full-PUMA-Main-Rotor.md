@@ -1,4 +1,4 @@
-# PUMA full rotor model
+# PUMA full main rotor model
 
 In this tutorial will be animating a full aeroelastic model of the main rotor of an
 [Aérospatiale SA 330 Puma][1] helicopter. The full model of the PUMA is
