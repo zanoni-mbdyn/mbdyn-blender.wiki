@@ -1,4 +1,4 @@
-# Rod elements
+# Rod Joints
 Basically, rod elements are imported in the same exact way as 2-node beams.  A
 3D straight line is created, hooked to the two objects associated with the
 two [MBDyn][1] nodes the joint connects.
