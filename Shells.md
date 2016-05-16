@@ -16,7 +16,7 @@ panel, a second dropdown menu is displayed, providing for the choice of importin
 elements joined as part of a single mesh object or as separated mesh objects.
 
 - - - 
-[![Shell4 import mode selection menu][shell4-imp-panel]][shell4-imp-panel]
+[![Shell4 import mode selection menu][shell4imp]][shell4imp]
 - - - 
 
 Please be aware that [Blender][2] is optimized to support relatively few, possibily very 
@@ -30,4 +30,4 @@ shown in the sliders above the `Import elements by type` button.
   [1]: https://www.mbdyn.org/
   [2]: https://www.blender.org/
   [shell4]: images/elements/shell4.png "Shell4 element imported as mesh plane"
-  [shell4-imp-panel]: images/elements/shell4_scene_panel.png "Shell4 import mode selection menu"
+  [shell4imp]: images/elements/shell4_scene_panel.png "Shell4 import mode selection menu"
