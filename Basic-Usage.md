@@ -102,9 +102,10 @@ The type shown in the dropdown menu matches that of [MBDyn][1], with the excepti
 that joint elements types are followed by a "j".
 
 As shown for nodes, it is possible to import elements with labels in a specified 
-interval. A dropdown menu is displayed in the case `shell4` elements are selected
-in the `Elements to import` menu, providing the choice of importing all shells as
-separated mesh objects or into a single mesh.
+interval. A dropdown menu is displayed in the case `shell4` elements are
+selected in the `Elements to import` menu, providing the choice of importing
+all shells as separated mesh objects or into a single mesh. Please visit the
+[shell elements page][4] for more details.
 
 If a Blender object is selected, another panel is drawn in the
 Properties->Object sidebar. The Panel allows the user to directly assign an
@@ -156,3 +157,4 @@ was read from the [MBDyn][1] output.
   [1]: https://www.mbdyn.org/
   [2]: https://www.blender.org/
   [3]: http://www.unidata.ucar.edu/software/netcdf/
+  [4]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Shells 
