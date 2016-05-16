@@ -21,7 +21,8 @@ elements joined as part of a single mesh object or as separated mesh objects.
 
 Please be aware that [Blender][2] is optimized to support relatively few, possibily very 
 complex (i.e. having a large number of vertices) mesh objects. So if the number of 
-shell elements in your model is high, you should probably import them in *batches* by 
+shell elements in your model is high, you should probably import them in *batches* 
+(possibily a single one, if the structure of your model allow it) by 
 selecting the `Joined in single mesh` option. The elements will be imported as the (quad)
 faces of a single mesh object called `shell4_MIN_MAX`, with `MIN` and `MAX` being, 
 respectively, the `first element to import` and `last element to import` properties
