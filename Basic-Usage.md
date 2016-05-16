@@ -93,14 +93,18 @@ to import, in the two sliders above the button.
 
 The second list contains the elements found in the `.log` file and recognised by
 the add-on. Please notice that *this is the most experimental part of the add-on*,
-and that *the majority of the elements are not supported as of now*. Only `rod`, 
+and that *the majority of the elements are not supported as of now*. Only `rod` 
 joints, `beam2`, `beam3` and `shell4` elements are supported fully. 
 The `Add element to the scene` button will spawn an object
 representing the selected element in the list. All the elements of a selected type
 can be imported at the same time by using the `Import elements by type` button.
 The type shown in the dropdown menu matches that of [MBDyn][1], with the exception
-that joint elements types are followed by a "j", as shown in the screenshot for
-`rod` (joint) elements.
+that joint elements types are followed by a "j".
+
+As shown for nodes, it is possible to import elements with labels in a specified 
+interval. A dropdown menu is displayed in the case `shell4` elements are selected
+in the `Elements to import` menu, providing the choice of importing all shells as
+separated mesh objects or into a single mesh.
 
 If a Blender object is selected, another panel is drawn in the
 Properties->Object sidebar. The Panel allows the user to directly assign an
