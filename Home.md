@@ -1,6 +1,8 @@
 Welcome to the **mbdyn-blender** wiki!  
 
-**mbdyn-blender** is a [Blender](http://www.blender.org/) add-on, written in
+**mbdyn-blender** is a postprocessing tool that creates 3D animations from multibody simulation result files.
+
+It is a [Blender](http://www.blender.org/) add-on, written in
 Python, that allows to import the output of the
 [free](http://www.gnu.org/philosophy/free-sw.html) multibody solver
 [MBDyn](https://www.mbdyn.org /) developed at the [Department of Aerospace Science and Technology](http://www.aero.polimi.it/) of [Politecnico di Milano
