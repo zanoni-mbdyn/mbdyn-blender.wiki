@@ -27,7 +27,8 @@ User Preferences, as shown in the picture below.
 ![User preferences panel of Blender -- File tab](images/blender_user_pref_2.png)
 ---
 
-# Optional Packages A few optional packages are needed to enable importing
+# Optional Packages 
+A few optional packages are needed to enable importing
 [MBDyn](https://www.mdbyn.org/) results in
 [NetCDF](http://www.unidata.ucar.edu/software/netcdf/) format, which in turn is
 needed to enable plotting support.
