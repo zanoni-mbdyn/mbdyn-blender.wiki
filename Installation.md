@@ -70,6 +70,7 @@ then install the python packages. For `NetCDF` support
 You might be warned by `pip3` that some required libraries are not installed in
 your system (quite probably at least `libhdf5-dev`). You can do it in the usual 
 way with `apt-get` or `aptitude`.
+
 For plotting
 - - -
 `# pip3 install pygal cairosvg tinycss lxml cssselect`
