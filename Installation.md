@@ -8,6 +8,11 @@ that you have downloaded. The add-on will be shown under the `Animation`
 category. You will have to activate it in the usual way, by clicking on the
 checkbox on the right.
 
+> If, upon the activation of the add-on, complaints that the `numpy` package
+> is not installed, please follow the instructions below to install `pip`, if
+> it is not already present in your system, and then install `numpy` with
+> `# pip install netCDF4 `
+
 ---
 ![User preferences panel of Blender --- Add-ons tab](images/blender_user_pref_1.png)
 ---
