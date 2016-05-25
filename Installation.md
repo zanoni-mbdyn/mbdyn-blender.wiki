@@ -65,11 +65,14 @@ installed Blender *from the Ubuntu repos*. Install
 - - - 
 then install the python packages. For `NetCDF` support
 - - -
-`# pip install netCDF4`
+`# pip3 install netCDF4`
 - - -
-for plotting
+You might be warned by `pip3` that some required libraries are not installed in
+your system (quite probably at least `libhdf5-dev`). You can do it in the usual 
+way with `apt-get` or `aptitude`.
+For plotting
 - - -
-`# pip install pygal cairosvg tinycss lxml cssselect`
+`# pip3 install pygal cairosvg tinycss lxml cssselect`
 - - -
 Again, NetCDF support is required to enable plotting.
 Pip might tell you that some dependencies are not met. For example, it might ask
