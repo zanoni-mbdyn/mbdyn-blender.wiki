@@ -1,6 +1,6 @@
 Welcome to the **mbdyn-blender** wiki!  
 
-**mbdyn-blender** is a postprocessing tool that help creating 3D animations from 
+**mbdyn-blender** is a postprocessing tool that helps creating 3D animations from 
 multibody simulation result files.
 
 It is a [Blender](http://www.blender.org/) add-on, written in
