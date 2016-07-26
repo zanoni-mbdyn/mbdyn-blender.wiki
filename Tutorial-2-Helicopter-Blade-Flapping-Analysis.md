@@ -21,7 +21,7 @@ begin: control data;
 ```
 
 This is not strictly necessary, but let's say highly recommended: it speeds up
-considerably the loading of the [MBDyn][3], and it enables plotting of
+considerably the loading of the [MBDyn][3] output, and it enables plotting of
 [MBDyn][3] variables directly in [Blender][4].
 
 We're going to assume that the model has been simulated simply with
