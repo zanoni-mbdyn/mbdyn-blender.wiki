@@ -37,6 +37,8 @@ following picture
 [![MBDyn nodes imported as empties][empties]][empties]
 - - -
 
+TO BE COMPLETED SOON! Thanks for your patience :)
+
   [1]: https://en.wikipedia.org/wiki/A%C3%A9rospatiale_SA_330_Puma
   [2]: https://www.mbdyn.org/?Documentation___Official_Documentation___Examples
   [3]: https://www.mbdyn.org/
