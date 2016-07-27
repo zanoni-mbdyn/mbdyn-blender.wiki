@@ -3,7 +3,7 @@
 Beam elements are imported as 3D curves, representing the reference line of the
 finite volume elements. An additional button labeled `Import profile (Selig)` is
 activated for every beam element in [Blender][1]'s `Data Properties` panel. It
-allows the automatic import and assigment of a cross-section profile to the beam
+allows the automatic import and assignment of a cross-section profile to the beam
 curve.
 
 ## 3-node beams
@@ -15,8 +15,8 @@ connects. To represent it in an accurate and flexible way in [Blender][1], a
 The curve control polygon is made of 4 vertices and 3 sides. The first and last
 control points define the begin and end point of the curve, and are directly
 connected to the [Blender][1] objects the relative [MBDyn][3] nodes are
-associtated to. The two internal control points are instead associated to two
-new objects, spawned when the element is impoted to the scene. You will notice
+associated to. The two internal control points are instead associated to two
+new objects, spawned when the element is imported to the scene. You will notice
 them in the Scene Outliner in the top right part of the [Blender][1] interface,
 having the same name of the curve object with `_M1` and `_M2` appended. They are
 by default hidden from the 3D view. 
@@ -50,7 +50,7 @@ X[3]	Y[3]
 ...
 ```
 where `<Section profile name>` is a tag that will be used to identify the
-section profile, `X[n]` and `Y[n]` the cartesian coordinates of the `n`-th point
+section profile, `X[n]` and `Y[n]` the Cartesian coordinates of the `n`-th point
 on the section. An example is given in the [helicopter blade flapping analysis
 tutorial][4]. 
 
@@ -71,7 +71,7 @@ would suggest).
 ## 2-node beams
 2-node beam elements are imported as a straight line connecting two points
 belonging to two different objects, to which [MBDyn][3] nodes are connected.
-The same indications just mentioned for 3-node beams (minus, objviously, the
+The same indications just mentioned for 3-node beams (apart from, obviously, the
 `Update configuration` operator) apply to 2-node beams as well.
 
 Also in this case a group is created, holding the curve object and the two
