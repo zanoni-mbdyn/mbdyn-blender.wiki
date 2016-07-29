@@ -79,6 +79,51 @@ space.
 [![MBDyn beams imported as NURBS curves][rods]][rods]
 - - -
 
+The model's base structure is already evident: if you'd so like, you can animate
+the scene by pressing on `Animate scene` in the Tool Panel. The output of the
+simulation consists in 2501 steps, that can take some time to load. Setting the
+frequency to some around 10 (i.e. to animate one frame every 10 simulated steps)
+will result in a manageable number of frames. If you'd like to output the final
+result in a movie, keep in mind that you should instead select a frequency
+according to the framerate of the movie. Standard framerates are 24, 25 or 29.97
+fps, so (considering that the final time of the simulation is 4.5 seconds), you
+should set the frequency to 2501/(4.5\*24) = 23, 2501/(4.5\*25) = 22 or
+2501/(4.5\*18), respectively.
+
+## 'Dressing up' the model
+Ok so now it is time to *dress up* the model, to make it look a bit more like an
+helicopter rotor :)
+
+First of all, let's grab a suitable profile for the blades. Head to
+[Airfoiltools][8] and click on *NACA 5 digit airfoils* on the left sidebar.
+Scroll down and download the *Selig format dat file* for the *NACA 23012 12%*
+arifoil. Save the file in the blender model folder (actually, you can save it
+wherever you like, but we like to keep things tidy, here).
+
+Then, you want to select all the beam curves. You can head to the Group
+Outliner, as shown in the following picture, and click on all the curve icons
+next to the name of the beam groups, holding the `SHIFT` key:
+- - -
+[![Beam groups in Groups Outliner][beams_groups]][beam_groups]
+- - -
+or you could use some Python trickery again. First, deselect all by pressing `A`
+(possibly, more than once). Then, head to the Python console and type
+```
+for obj in D.objects:
+    if 'beam' in obj.name and 'M' not in obj.name:
+        obj.select = True
+```
+Now press the `Load profile (Selig)` button in the Data Properties panel:
+- - -
+[![The load Selig profile operator in Data Panel][load_selig]][load_selig]
+- - -
+and locate the *NACA 23012* Selig-formatted file you saved before. The profile
+is automatically assigned as a bevel shape for all the selected beam curves. You
+should have something similar to what is shown in the next picture
+- - -
+[![NACA23012 profile assigned to the beam3 curves][beam_profile_1]][beam_profile_1]
+- - -
+
 
 
 TO BE COMPLETED SOON! Thanks for your patience :)
@@ -90,6 +135,11 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [5]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Tutorial-2-Helicopter-Blade-Flapping-Analysis
   [6]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Beams
   [7]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rod-Joints
+  [8]: http://www.airfoiltools.com
   [empties]: images/tutorials/puma/nodes_empties.png "MBDyn nodes imported as empties"
   [beams]: images/tutorials/puma/beams.png "MBDyn beams imported as NURBS curves"
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
+  [beams_groups]: images/tutorials/puma/group_beams.png "Beam groups in Groups Outliner"
+  [load_selig]: images/tutorials/puma/load_profile.png "The load Selig profile operator in Data Panel"
+  [beam_profile_1]:  images/tutorials/puma/beam_profile_1.png "NACA23012 profile assigned to the beam3 curves"
+
