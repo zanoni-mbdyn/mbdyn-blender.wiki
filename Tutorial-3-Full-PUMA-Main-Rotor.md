@@ -141,5 +141,5 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
   [beams_groups]: images/tutorials/puma/group_beams.png "Beam groups in Groups Outliner"
   [load_selig]: images/tutorials/puma/load_profile.png "The load Selig profile operator in Data Panel"
-  [beam_profile_1]:  images/tutorials/puma/beam_profile_1.png "NACA23012 profile assigned to the beam3 curves"
+  [beam_profile_1]:  images/tutorials/puma/blade_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
 
