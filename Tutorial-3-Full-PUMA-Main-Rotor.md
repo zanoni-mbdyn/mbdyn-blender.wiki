@@ -143,7 +143,7 @@ Then, we want to move the origin of the axes attached to the section to a
 quarter of the chord length: in the Location fields of the Transform Panel place
 `-0.25*0.537` in the x direction, to move the profile to the left of that
 quantity. Now make sure that the cursor is the the origin (for example with
-`Shift + S` -> `Cursor to Center), press `Shift + Alt + Ctrl + C` and select
+`Shift + S` -> `Cursor to Center`), press `Shift + Alt + Ctrl + C` and select
 `Origin to 3D Cursor`. You should now have something similar to what is shown in
 the screenshow below
 - - -
