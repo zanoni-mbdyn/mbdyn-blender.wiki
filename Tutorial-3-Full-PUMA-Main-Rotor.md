@@ -122,7 +122,7 @@ and locate the *NACA 23012* Selig-formatted file you saved before. The profile
 is automatically assigned as a bevel shape for all the selected beam curves. You
 should have something similar to what is shown in the next picture
 - - -
-[![NACA23012 profile assigned to the beam3 curves][beam_profile_1]][beam_profile_1]
+[![NACA23012 profile assigned to the beam3 curves][beams_profiles_1]][beams_profiles_1]
 - - -
 
 The profile curve is placed on the first empty layer: in this case, layer 2. We
@@ -194,8 +194,8 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
   [beams_groups]: images/tutorials/puma/groups_beams.png "Beam groups in Groups Outliner"
   [load_selig]: images/tutorials/puma/load_profile.png "The load Selig profile operator in Data Panel"
-  [beam_profile_1]: images/tutorials/puma/blades_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
-  [beam_profile_2]: images/tutorials/puma/blades_profiles_2.png "NACA23012 profile scaled and placed in the correct position"
+  [beams_profiles_1]: images/tutorials/puma/blade_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
+  [beams_profiles_2]: images/tutorials/puma/blade_profiles_2.png "NACA23012 profile scaled and placed in the correct position"
   [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
   [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
 
