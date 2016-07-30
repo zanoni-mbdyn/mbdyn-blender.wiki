@@ -87,8 +87,8 @@ will result in a manageable number of frames. If you'd like to output the final
 result in a movie, keep in mind that you should instead select a frequency
 according to the framerate of the movie. Standard framerates are 24, 25 or 29.97
 fps, so (considering that the final time of the simulation is 4.5 seconds), you
-should set the frequency to 2501/(4.5\*24) = 23, 2501/(4.5\*25) = 22 or
-2501/(4.5\*29.97) = 18, respectively.
+should set the frequency to `2501/(4.5*24) = 23`, `2501/(4.5*25) = 22` or
+`2501/(4.5*29.97)` = 18, respectively.
 
 ## 'Dressing up' the model
 Ok so now it is time to *dress up* the model, to make it look a bit more like an
@@ -141,7 +141,7 @@ them) in the Transform Panel.
 
 Then, we want to move the origin of the axes attached to the section to a
 quarter of the chord length: in the Location fields of the Transform Panel place
-`-0.25\*0.537` in the x direction, to move the profile to the left of that
+`-0.25*0.537` in the x direction, to move the profile to the left of that
 quantity. Now make sure that the cursor is the the origin (for example with
 `Shift + S` -> `Cursor to Center`), press `Shift + Alt + Ctrl + C` and select
 `Origin to 3D Cursor`. You should now have something similar to what is shown in
