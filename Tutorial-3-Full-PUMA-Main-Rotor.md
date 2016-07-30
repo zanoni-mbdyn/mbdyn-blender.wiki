@@ -94,6 +94,7 @@ should set the frequency to 2501/(4.5\*24) = 23, 2501/(4.5\*25) = 22 or
 Ok so now it is time to *dress up* the model, to make it look a bit more like an
 helicopter rotor :)
 
+### Blade airfoil profile
 First of all, let's grab a suitable profile for the blades. Head to
 [Airfoiltools][8] and click on *NACA 5 digit airfoils* on the left sidebar.
 Scroll down and download the *Selig format dat file* for the *NACA 23012 12%*
@@ -124,7 +125,59 @@ should have something similar to what is shown in the next picture
 [![NACA23012 profile assigned to the beam3 curves][beam_profile_1]][beam_profile_1]
 - - -
 
+The profile curve is placed on the first empty layer: in this case, layer 2. We
+want to scale it down to the correct dimensions and move the origin of blender
+reference frame of the curve object to the correct position. 
+If you have taken your time to take a peek in the [MBDyn][3] model files, you
+might have noticed that the parameters for the aerodynamics of the rotor blades
+are written in the `blade.set` file, in particular at line 44:
+```
+44 set: const real blade_chord     = 0.537;        # m
+```
+we want to scale the profile to have that length. Since profiles loaded in Selig
+format have unit cord length, we want to scale the shape uniformingly by a
+factor `0.537`. Just select the curve and enter `0.537` in the Scale fields (all of
+them) in the Transform Panel. 
 
+Then, we want to move the origin of the axes attached to the section to a
+quarter of the chord length: in the Location fields of the Transform Panel place
+`-0.25*0.537` in the x direction, to move the profile to the left of that
+quantity. Now make sure that the cursor is the the origin (for example with
+`Shift + S` -> `Cursor to Center), press `Shift + Alt + Ctrl + C` and select
+`Origin to 3D Cursor`. You should now have something similar to what is shown in
+the screenshow below
+- - -
+[![NACA23012 profile scaled and placed in the correct position][beam_profile_2][beam_profile_2]
+- - -
+
+Now, moving back to layer 1, the blades should now look a lot more realistic. To
+add a little bit more of realism, let's add a taper profile to the beams closer
+to the root of the blade. 
+
+Switch to layer 3 and create a NURBS curve with the parameters shown in the next
+screenshot
+- - -
+[![Taper profile for blade roots][taper][taper]
+- - -
+You can define your own shape at will. What worked for me are the following `(X,
+Y)` coordinates for the four points (named progressively from left to right): 
+```
+1 (0.0, 0.35)
+2 (0.35, 0.35)
+3 (0.6, 1.0)
+4 (1.0, 1.0)
+```
+Select, one at a time, the blade root beams (the objects named `beam3_
+11400`, `beam3_12400`, `beam3_13400`, `beam3_14400`) and select the NURBS curve
+you just created as a taper object. You should have something similar to the
+screenshow below
+- - - 
+[![Taper profile applied to root blade beams][taper_applied][taper_applied]
+- - - 
+Now select the tip beams' objects (objects names 'beam3_11406`, `beam3_12406`,
+`beam3_13406`, `beam3_14406`) and select the `Fill Caps` option, to *close* the
+blade tips with a solid face. The checkbox is also located in the Geometry
+Panel.
 
 TO BE COMPLETED SOON! Thanks for your patience :)
 
@@ -141,5 +194,8 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
   [beams_groups]: images/tutorials/puma/groups_beams.png "Beam groups in Groups Outliner"
   [load_selig]: images/tutorials/puma/load_profile.png "The load Selig profile operator in Data Panel"
-  [beam_profile_1]:  images/tutorials/puma/blade_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
+  [beam_profile_1]: images/tutorials/puma/blades_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
+  [beam_profile_2]: images/tutorials/puma/blades_profiles_2.png "NACA23012 profile scaled and placed in the correct position"
+  [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
+  [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
 
