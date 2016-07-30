@@ -147,7 +147,7 @@ quantity. Now make sure that the cursor is the the origin (for example with
 `Origin to 3D Cursor`. You should now have something similar to what is shown in
 the screenshow below
 - - -
-[![NACA23012 profile scaled and placed in the correct position][beam_profile_2][beam_profile_2]
+[![NACA23012 profile scaled and placed in the correct position][beam_profile_2]][beam_profile_2]
 - - -
 
 Now, moving back to layer 1, the blades should now look a lot more realistic. To
@@ -157,7 +157,7 @@ to the root of the blade.
 Switch to layer 3 and create a NURBS curve with the parameters shown in the next
 screenshot
 - - -
-[![Taper profile for blade roots][taper][taper]
+[![Taper profile for blade roots][taper]][taper]
 - - -
 You can define your own shape at will. What worked for me are the following `(X,
 Y)` coordinates for the four points (named progressively from left to right): 
@@ -172,7 +172,7 @@ Select, one at a time, the blade root beams (the objects named `beam3_
 you just created as a taper object. You should have something similar to the
 screenshow below
 - - - 
-[![Taper profile applied to root blade beams][taper_applied][taper_applied]
+[![Taper profile applied to root blade beams][taper_applied]][taper_applied]
 - - - 
 Now select the tip beams' objects (objects names 'beam3_11406`, `beam3_12406`,
 `beam3_13406`, `beam3_14406`) and select the `Fill Caps` option, to *close* the
