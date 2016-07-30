@@ -12,12 +12,12 @@ As was the case in the [helicopter blade analysis tutorial][5], the NetCDF
 output is enabled by activating the related option in the `control data`
 section of the input file
 
-` ` `
+```
 begin: control data;
 	...
 	output results: netcdf;
  end: control data;
-` ` `
+```
 
 Again, this is not strictly necessary, but let's say highly recommended: 
 it speeds up considerably the loading of the [MBDyn][3] output, and it 
@@ -59,26 +59,22 @@ The plain axes empties are auxiliary objects used in the animation of `beam3` el
 that can be hidden by manually selecting them in the Scene Outline and pressing `H` or by
 clicking on the small eye found next to their names. You can also use some very simple
 python commands to do so from the python console:
-
-` ` `
+```
 for obj in D.objects:
 	if 'M1' in obj.name:
 		obj.hide = True
-` ` `
-
+```
 and repeating that for the second set of auxiliary objects:
-
-` ` `
+```
 for obj in D.objects:
 	if 'M2' in obj.name:
 		obj.hide = True
-` ` `
+```
 
 The same procedure can be used to import the four `rod` elements representing
 the pitch links.  This time, as explained in the [wiki page][7] on the rod
 joints import, the deformable elements are represented as straight 3D lines in
 space.
-
 - - -
 [![MBDyn beams imported as NURBS curves][rods]][rods]
 - - -
@@ -98,7 +94,6 @@ should set the frequency to 2501/(4.5\*24) = 23, 2501/(4.5\*25) = 22 or
 Ok so now it is time to *dress up* the model, to make it look a bit more like an
 helicopter rotor :)
 
-### Blades profile
 First of all, let's grab a suitable profile for the blades. Head to
 [Airfoiltools][8] and click on *NACA 5 digit airfoils* on the left sidebar.
 Scroll down and download the *Selig format dat file* for the *NACA 23012 12%*
@@ -109,35 +104,26 @@ Then, you want to select all the beam curves. You can head to the Group
 Outliner, as shown in the following picture, and click on all the curve icons
 next to the name of the beam groups, holding the `SHIFT` key:
 - - -
-[![Beam groups in Groups Outliner][beams_groups]][beams\_groups]
+[![Beam groups in Groups Outliner][beams_groups]][beams_groups]
 - - -
-or you could make use some Python trickery again. First, deselect all by pressing `A`
+or you could use some Python trickery again. First, deselect all by pressing `A`
 (possibly, more than once). Then, head to the Python console and type
-
-` ` `
+```
 for obj in D.objects:
     if 'beam' in obj.name and 'M' not in obj.name:
         obj.select = True
-` ` `
-
+```
 Now press the `Load profile (Selig)` button in the Data Properties panel:
 - - -
-[![The load Selig profile operator in Data Panel][load_selig]][load\_selig]
+[![The load Selig profile operator in Data Panel][load_selig]][load_selig]
 - - -
 and locate the *NACA 23012* Selig-formatted file you saved before. The profile
 is automatically assigned as a bevel shape for all the selected beam curves. You
 should have something similar to what is shown in the next picture
 - - -
-[![NACA23012 profile assigned to the beam3 curves][beam_profile_1]][beam\_profile\_1]
+[![NACA23012 profile assigned to the beam3 curves][beam_profile_1]][beam_profile_1]
 - - -
-The airfoil profile, when it is imported, is placed on the first empty layer.
-In this case, therefore, you can find it on layer 2.
 
-If you took your time to take a look at the [MBDyn][3] model files, you might
-have noticed that in file
-- - -
-[![Blade profile scaled and positioned][beam_profile_2][beam\_profile\_2]
-- - - 
 
 
 TO BE COMPLETED SOON! Thanks for your patience :)
@@ -156,4 +142,4 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [beams_groups]: images/tutorials/puma/group_beams.png "Beam groups in Groups Outliner"
   [load_selig]: images/tutorials/puma/load_profile.png "The load Selig profile operator in Data Panel"
   [beam_profile_1]:  images/tutorials/puma/blade_profiles_1.png "NACA23012 profile assigned to the beam3 curves"
-  [beam_profile_2]: images/tutorials/puma/blade_profiles_2.png "Blade profile scaled and positioned"
+
