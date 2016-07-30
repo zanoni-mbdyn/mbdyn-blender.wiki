@@ -167,6 +167,9 @@ Y)` coordinates for the four points (named progressively from left to right):
 3 (0.6, 1.0)
 4 (1.0, 1.0)
 ```
+You may want to rename the object you just created to something more telling,
+like `BladeTaper` or something similar.
+
 Select, one at a time, the blade root beams (the objects named `beam3_
 11400`, `beam3_12400`, `beam3_13400`, `beam3_14400`) and select the NURBS curve
 you just created as a taper object. You should have something similar to the
@@ -179,6 +182,15 @@ Now select the tip beams' objects (objects names `beam3_11406`, `beam3_12406`,
 blade tips with a solid face. The checkbox is also located in the Geometry
 Panel.
 
+### Pitch links sections
+For the pitch links, we want a very simple bevel curve: a circle of diameter `2
+cm`. Select layer 4, add a circle and give it Size `0.02` in all
+directions. Now select it as the bevel objects for the pitch links' rods
+(objects `rodj_11400`, `rodj_12400`, `rodj_13400`, `rodj_14400`) and select as a
+bevel object for each the cirle you have just created.
+### Rotor Head
+
+### Rendering
 TO BE COMPLETED SOON! Thanks for your patience :)
 
   [1]: https://en.wikipedia.org/wiki/A%C3%A9rospatiale_SA_330_Puma
