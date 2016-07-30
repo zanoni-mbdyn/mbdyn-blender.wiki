@@ -147,7 +147,7 @@ quantity. Now make sure that the cursor is the the origin (for example with
 `Origin to 3D Cursor`. You should now have something similar to what is shown in
 the screenshow below
 - - -
-[![NACA23012 profile scaled and placed in the correct position][beam_profile_2]][beam_profile_2]
+[![NACA23012 profile scaled and placed in the correct position][beams_profiles_2]][beams_profiles_2]
 - - -
 
 Now, moving back to layer 1, the blades should now look a lot more realistic. To
