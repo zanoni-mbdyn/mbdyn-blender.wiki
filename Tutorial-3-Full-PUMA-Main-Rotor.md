@@ -104,7 +104,7 @@ Then, you want to select all the beam curves. You can head to the Group
 Outliner, as shown in the following picture, and click on all the curve icons
 next to the name of the beam groups, holding the `SHIFT` key:
 - - -
-[![Beam groups in Groups Outliner][beams_groups]][beam_groups]
+[![Beam groups in Groups Outliner][beams_groups]][beams_groups]
 - - -
 or you could use some Python trickery again. First, deselect all by pressing `A`
 (possibly, more than once). Then, head to the Python console and type
