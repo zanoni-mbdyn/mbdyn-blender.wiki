@@ -174,7 +174,7 @@ screenshow below
 - - - 
 [![Taper profile applied to root blade beams][taper_applied]][taper_applied]
 - - - 
-Now select the tip beams' objects (objects names 'beam3_11406`, `beam3_12406`,
+Now select the tip beams' objects (objects names `beam3_11406`, `beam3_12406`,
 `beam3_13406`, `beam3_14406`) and select the `Fill Caps` option, to *close* the
 blade tips with a solid face. The checkbox is also located in the Geometry
 Panel.
