@@ -196,7 +196,7 @@ a *PUMA-like* rotor head, since both geometry and dimensions, aside from the
 ones that really matter for the purposed of matching with the [MBDyn][3] model,
 are arbitrarily guessed... Anyway, it will serve our purposes fine!
 - - -
-[![Rotor head CAD assembly][cad][cad]]
+[![Rotor head CAD assembly][cad]][cad]
 - - -
 The tags in the figure reflect the name of the `.stl` files the CAD assembly has
 been split into, each containing the geometry of a component represented in the
