@@ -45,7 +45,7 @@ OK, so now we have the first hint that we're dealing with an helicopter rotor.
 In the [MBDyn][3] model, the blades are modeled with `beam3` elements, to take 
 into account their deformation. We can import all the `beam3` elements at once
 by going to the Scene Properties Panel, scrolling down to the [MBDyn][3] element
-list, select `beam3` in the `Elements to import` dropdown menu, inserting a random
+list, select `beam3` in the `Elements to import` drop-down menu, inserting a random
 big number in the `last element to import` field and click on `Import elements
 by type` button. The result is shown in the following picture
 - - - 
@@ -135,17 +135,17 @@ are written in the `blade.set` file, in particular at line 44:
 44 set: const real blade_chord     = 0.537;        # m
 ```
 we want to scale the profile to have that length. Since profiles loaded in Selig
-format have unit cord length, we want to scale the shape uniformingly by a
+format have unit cord length, we want to scale the shape uniformly by a
 factor `0.537`. Just select the curve and enter `0.537` in the Scale fields (all of
 them) in the Transform Panel. 
 
 Then, we want to move the origin of the axes attached to the section to a
 quarter of the chord length: in the Location fields of the Transform Panel place
 `-0.25*0.537` in the x direction, to move the profile to the left of that
-quantity. Now make sure that the cursor is the the origin (for example with
+quantity. Now make sure that the cursor is in the origin (for example with
 `Shift + S` -> `Cursor to Center`), press `Shift + Alt + Ctrl + C` and select
 `Origin to 3D Cursor`. You should now have something similar to what is shown in
-the screenshow below
+the screenshot below
 - - -
 [![NACA23012 profile scaled and placed in the correct position][beams_profiles_2]][beams_profiles_2]
 - - -
@@ -173,7 +173,7 @@ like `BladeTaper` or something similar.
 Select, one at a time, the blade root beams (the objects named `beam3_
 11400`, `beam3_12400`, `beam3_13400`, `beam3_14400`) and select the NURBS curve
 you just created as a taper object. You should have something similar to the
-screenshow below
+screenshot below
 - - - 
 [![Taper profile applied to root blade beams][taper_applied]][taper_applied]
 - - - 
@@ -187,8 +187,55 @@ For the pitch links, we want a very simple bevel curve: a circle of diameter `2
 cm`. Select layer 4, add a circle and give it Size `0.02` in all
 directions. Now select it as the bevel objects for the pitch links' rods
 (objects `rodj_11400`, `rodj_12400`, `rodj_13400`, `rodj_14400`) and select as a
-bevel object for each the cirle you have just created.
+bevel object for each the circle you have just created.
+
 ### Rotor Head
+In the `tests/puma_rotor/cad` directory of the repository, a full CAD 3D model
+of the PUMA rotor head is provided. Well, actually the model provided is that of
+a *PUMA-like* rotor head, since both geometry and dimensions, aside from the
+ones that really matter for the purposed of matching with the [MBDyn][3] model,
+are arbitrarily guessed... Anyway, it will serve our purposes fine!
+- - -
+[![Rotor head CAD assembly][cad][cad]]
+- - -
+The tags in the figure reflect the name of the `.stl` files the CAD assembly has
+been split into, each containing the geometry of a component represented in the
+[MBDyn][3] model by a node.
+
+Let's start by loading in [Blender][4] the `swashplate.stl` file. Go to
+`File`->`Import...`->`Stl (.stl)` and locate the file. After the import,
+[Blender][4] will automatically select the file. The default units in the `.stl`
+files are millimiters, while the [MBDyn][3] models uses meters, so we have to
+scale the mesh by a factor `0.001`. Press `S` and type `0.001`, then press
+`Return` to do so. 
+
+Another thing that we want to do is to place the local axes of the swashplate
+mesh in the correct position. By going into Edit Mode (hitting `TAB`), you can
+notice that the origin of the mesh geometry is already in the correct location,
+while by returning into Object mode (again hitting `TAB`) you'll notice that the
+origin of the Object is not. Simply hit `Shift + Alt + Ctrl + C` and select
+`Origin to Geometry` to fix the local axes origin. Hit `R`, then `X` and type
+`-90` and press return to fix also the axes orientation, placing the `Z` axis
+upward. Hit `Ctrl + A` and then select `Rotation` to apply the rotation,
+re-defining the reference orientation of the Object.
+
+The node representing the rotating swashplate is node `10300`: you can work it
+out by looking at the `set` statements in files `puma.set`, `hub.nod` and
+`puma-4blade-elastic`, or just watching at the central part of the rotor, moving
+between frames of the animated [Blender][4] model. We want to place the
+swashplate Object in the same location and with the same orientation of the
+Empty representing its node: select it by clicking on the object named
+`node_10300` in the Scene Outline. Hit `Shift + S` and select `Cursor to
+Selected` to move the cursor in the origin of the node's Empty Axes. Then select
+the swashplate Object, hit again `Shift + S` and select `Selection to Cursor`.
+
+Next, rotate the swashplate Object about its `Z`-axis (by pressing `R` and then
+`Z`) to align it correctly: you'll know that it is in the correct orientation
+when the pitch links will be in the center of their connections. A look at the
+next screenshot will hopefully help you:
+- - -
+[![Swashplate mesh correcly positioned][swashplate]][swashplate]
+- - -
 
 ### Rendering
 TO BE COMPLETED SOON! Thanks for your patience :)
@@ -210,4 +257,6 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [beams_profiles_2]: images/tutorials/puma/blade_profiles_2.png "NACA23012 profile scaled and placed in the correct position"
   [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
   [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
+  [cad]: images/tutorials/puma/cad.png "Rotor head CAD assembly"
+  [swashplate]: images/tutorials/puma/swashplate.png "Swashplate mesh correctly positioned"
 
