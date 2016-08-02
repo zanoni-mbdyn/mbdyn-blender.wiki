@@ -31,7 +31,8 @@ User Preferences, as shown in the picture below.
 A few optional packages are needed to enable importing
 [MBDyn](https://www.mdbyn.org/) results in
 [NetCDF](http://www.unidata.ucar.edu/software/netcdf/) format, which in turn is
-needed to enable plotting support.
+needed to enable the plotting of [MBDyn][https://www.mbdyn.org/] from the 
+[Blender][https://www.blender.org] interface.
 
 ## Linux
 ### Fedora 22 and 23
