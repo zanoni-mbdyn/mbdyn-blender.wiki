@@ -383,6 +383,7 @@ interested and I'll share the final .blend file.
   [flap_hinge_1]: images/tutorials/puma/flap_hinge_1.png "Flap hinge object preparation"
   [flap_hinge_2]: images/tutorials/puma/flap_hinge_2.png "Flap hinge object preparation"
   [flap_hinge_3]: images/tutorials/puma/flap_hinge_3.png "Flap hinge object preparation"
+  [rotor_head]: images/tutorials/puma/full_head.png "Full rotor head assembly"
   [pitch_hinge]: images/tutorials/puma/pitch_hinge.png "Pitch hinge object preparation"
   [hinges]: images/tutorials/puma/hinges.png "Rotor hinges in place"
   [render_full]: images/tutorials/puma/render_full.png "Render of the full rotor"
