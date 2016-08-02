@@ -342,7 +342,7 @@ by matching the lag hinges with their seatings and the compass ball joints and
 their seatings. Don't forget to parent the `hub` Object to the `node_10300`
 Empty Axes Object, and you should get to something similar to this:
 - - -
-[![Rotor head full assembly][full_head]][full_head]
+[![Rotor head full assembly][rotor_head]][rotor_head]
 - - -
 ... And that's it! The model is ready to be animated! Best of things, it won't
 require any other adjustment as you go through different simulations: as long as
