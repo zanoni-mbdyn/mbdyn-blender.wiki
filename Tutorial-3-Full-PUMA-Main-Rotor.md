@@ -253,9 +253,8 @@ Apply the rotation by pressing `Ctrl + A` and selecting `Rotation`.
 
 Select the first lag hinge node Empty Object, which is `node_11100`, press
 `Shift + S`, select `Cursor to Selection`. Then select the lag hinge mesh, press
-again `Shift
-+ S` and this time select `Selection to Cursor`. This way, you will have moved
-  the lag hinge mesh in the correct position. 
+again `Shift + S` and this time select `Selection to Cursor`. This way, you will
+have moved the lag hinge mesh in the correct position. 
 
 Now double check that you have only the lag hinge Object selected and hit `Shift + D`
 to duplicate it. Select the second lag hinge node Empty Object `node_12100`, hit
