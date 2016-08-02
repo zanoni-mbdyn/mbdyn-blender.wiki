@@ -202,6 +202,7 @@ The tags in the figure reflect the name of the `.stl` files the CAD assembly has
 been split into, each containing the geometry of a component represented in the
 [MBDyn][3] model by a node.
 
+#### Swashplate rotating disc
 Let's start by loading in [Blender][4] the `swashplate.stl` file. Go to
 `File`->`Import...`->`Stl (.stl)` and locate the file. After the import,
 [Blender][4] will automatically select the file. The default units in the `.stl`
@@ -230,15 +231,132 @@ Selected` to move the cursor in the origin of the node's Empty Axes. Then select
 the swashplate Object, hit again `Shift + S` and select `Selection to Cursor`.
 
 Next, rotate the swashplate Object about its `Z`-axis (by pressing `R` and then
-`Z`) to align it correctly: you'll know that it is in the correct orientation
-when the pitch links will be in the center of their connections. A look at the
-next screenshot will hopefully help you:
-- - -
-[![Swashplate mesh correcly positioned][swashplate]][swashplate]
-- - -
+`Z`) to align it: place the pitch links approximately in the center of their
+joint sections, for now.
 
-### Rendering
-TO BE COMPLETED SOON! Thanks for your patience :)
+- - -
+[![Swashplate mesh object correcly positioned][swashplate]][swashplate]
+- - -
+#### Lag hinges
+Let's now focus on the lag hinge: import the `lag_hinge.stl` file and scale the
+mesh as before. Hit `Shit + Alt + Ctrl + C` and select `Origin to Geometry`:
+also in this case, this is all you need to do to place the local axes in the
+correct position.
+
+Now, to align the local axes with respect to the [MBDyn][3] node, rotate the
+mesh by `90°` about the `X`-axis and by `180°` about the `Z`-axis to get the
+mesh in the orientation shown in the screenshot:
+- - - 
+[![Lag hinge mesh object][lag_hinge]][lag_hinge]
+- - - 
+Apply the rotation by pressing `Ctrl + A` and selecting `Rotation`.
+
+Select the first lag hinge node Empty Object, which is `node_11100`, press
+`Shift + S`, select `Cursor to Selection`. Then select the lag hinge mesh, press
+again `Shift
++ S` and this time select `Selection to Cursor`. This way, you will have moved
+  the lag hinge mesh in the correct position. 
+
+Now double check that you have only the lag hinge Object selected and hit `Shift + D`
+to duplicate it. Select the second lag hinge node Empty Object `node_12100`, hit
+`Shift + S`, select `Cursor to Selection`... You got it: just repeat the process
+to position also the second lag hinge Object. To align it, apply a rotation
+about the `Z`-axis of `90°`, to match the orientation of the `node_12100`
+Object. 
+
+Repeat the process for the other two lag hinges, and you'll what is shown in the
+following screenshot
+- - -
+[![All 4 lag hinge meshes in the correct positions][lag_hinges]][lag_hinges]
+- - - 
+
+All is left to do is to assign the correct parenting: select the lag hinge
+object first, the node Object second holding `Shift` (this way, the node Object
+will be the active Object) and then press `Ctrl + P` and select `Object` to set
+the parenting. In the outline, the parenting will be reflected by the mesh
+object being moved under the node Object in the tree.
+
+So for example for the first lag hinge, after you have selected the mesh Object,
+hold `Shift` and select the `node_11200` object. Move the cursor to the 3D View
+and hit `Ctrl + P` and select `Object`. Repeat the process with the others lag
+hinges.
+
+#### Flap hinges
+Import the `flap_hinge.stl` file, scale it and tab into Edit Mode: we want to
+place the local reference frame in the middle of the *fork*, on the axis passing
+though the centers of the cilindrical sections that protrude at each side. To do
+so, let's first place the reference frame where the central vertex of the
+outside faces of the cylinders is (look at the next image):
+- - -
+[![Flap hinge object preparation][flap_hinge_1]][flap_hinge_1]
+- - -
+Then do the usual procedure to align it with the first flap hinge node Empty
+Object `node_11200`: select the `node_11200` Object, hit `Shift + S` and click
+on `Cursor to Selected`, then select the `flap hinge` object, hit again `Shift +
+S` and select `Selection to Cursor`. You'll get to this configuration:
+- - - 
+[![Flap hinge object preparation][flap_hinge_2]][flap_hinge_2]
+- - -
+Click on the `Y`-axis of the flap hinge Object (the green arrow) and drag it to
+place it in the correct position. If you did not move the Cursor in the process,
+directly press `Shift + Alt + Ctrl + C` and select `Origin to 3D Cursor`. If you
+happened to move the Cursor, first place it back in the `node_11200` origin by
+selecting the Object and, as usual, pressing `Shift + S` and selecting `Cursor
+to Selection`, then proceed to move the origin of the flap hinge Object. 
+- - - 
+[![Flap hinge object preparation][flap_hinge_3]][flap_hinge_3]
+- - - 
+Duplicate the flap hinge mesh and repeat the process, aligning all the meshes to
+the nodes' Empties. Assign the parenting as you've done for the lag hinges. 
+
+#### Pitch hinge
+As you did before, load the `pitch_hinge.stl` file, scale it down by a factor
+`0.001`, hit `Shift + Alt + Ctrl + C` and select `Origin to Geometry`, place the
+mesh in the same location of the `node_11400` Object and rotate it to match the
+node orientation. You'll get to this configuration:
+- - - 
+[![Pitch hinge object preparation][pitch_hinge]][pitch_hinge]
+- - - 
+You just have to move the mesh by dragging the red arrow to align the sections
+of the flap hinge and the flap hinge. Also make sure that the pitch link joint
+is correcly aligned with the pitch link rod! As done for the other hinges,
+duplicate the object, place them in the correct positions and assign the
+parenting to the `node_11400`, `node_12400`, `node_13400` and `node_14400`
+Objects. 
+
+We have completed the positioning and parenting of the rotor hinges: you should
+have something similar to this:
+- - - 
+[![Rotor hinges in place][hinges]][hinges]
+- - - 
+
+#### Rotor hub
+The last piece that we have to place and parent is the hub mesh, that you can
+find in the `hub.stl` file. The node that represents this rigid body is
+`node_10300`. The procedure is the same as the swashplate and the hinges meshes:
+import the file, scale it, move the local axes to the Geometry axes, rotate it
+to have the `Z` axis pointing upward, select the `node_10300` Object, move the
+cursor to its origin, then move the `hub` Object to the cursor. You should have
+to then move the mesh along the `Z` axis and rotate it about the same axis to
+mate it with the hinges and swashplate meshes: you'll find the correct position
+by matching the lag hinges with their seatings and the compass ball joints and
+their seatings. Don't forget to parent the `hub` Object to the `node_10300`
+Empty Axes Object, and you should get to something similar to this:
+- - -
+[![Rotor head full assembly][full_head]][full_head]
+- - -
+... And that's it! The model is ready to be animated! Best of things, it won't
+require any other adjustment as you go through different simulations: as long as
+you don't rename the nodes in the [MBDyn][3] input files, you can just load a
+new result file and animate the [Blender][4] scene again!
+
+### Renders
+Just some images (and soon animations): I simply added some materials to the
+bladed and the rotor head assembly, some lights and a camera, and rendered the
+result. Send me a request [here](mailto:andrea.zanoni@polimi.it) if you're
+interested and I'll share the final .blend file.
+
+*Happy Simulations :)*
 
   [1]: https://en.wikipedia.org/wiki/A%C3%A9rospatiale_SA_330_Puma
   [2]: https://www.mbdyn.org/?Documentation___Official_Documentation___Examples
@@ -258,5 +376,11 @@ TO BE COMPLETED SOON! Thanks for your patience :)
   [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
   [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
   [cad]: images/tutorials/puma/cad.png "Rotor head CAD assembly"
-  [swashplate]: images/tutorials/puma/swashplate.png "Swashplate mesh correctly positioned"
-
+  [swashplate]: images/tutorials/puma/swashplate.png "Swashplate mesh object correctly positioned"
+  [lag_hinge]: images/tutorials/puma/lag_hinge.png "Lag hinge mesh object"
+  [lag_hinges]: images/tutorials/puma/lag_hinges_final.png "All 4 lag hinge meshes in the correct positions"
+  [flap_hinge_1]: images/tutorials/puma/flap_hinge_1.png "Flap hinge object preparation"
+  [flap_hinge_2]: images/tutorials/puma/flap_hinge_2.png "Flap hinge object preparation"
+  [flap_hinge_3]: images/tutorials/puma/flap_hinge_3.png "Flap hinge object preparation"
+  [pitch_hinge]: images/tutorials/puma/pitch_hinge.png "Pitch hinge object preparation"
+  [hinges]: images/tutorials/puma/hinges.png "Rotor hinges in place"
