@@ -355,6 +355,8 @@ Just some images (and soon animations): I simply added some materials to the
 bladed and the rotor head assembly, some lights and a camera, and rendered the
 result. Send me a request [here](mailto:andrea.zanoni@polimi.it) if you're
 interested and I'll share the final .blend file.
+[![Render of the full rotor][render_full]][render_full]
+[![Render of the rotor head][render_head]][render_head]
 
 *Happy Simulations :)*
 
@@ -384,3 +386,6 @@ interested and I'll share the final .blend file.
   [flap_hinge_3]: images/tutorials/puma/flap_hinge_3.png "Flap hinge object preparation"
   [pitch_hinge]: images/tutorials/puma/pitch_hinge.png "Pitch hinge object preparation"
   [hinges]: images/tutorials/puma/hinges.png "Rotor hinges in place"
+  [render_full]: images/tutorials/puma/render_full.png "Render of the full rotor"
+  [render_head]: images/tutorials/puma/render_head.png "Render of the rotor head"
+
