@@ -196,7 +196,7 @@ a *PUMA-like* rotor head, since both geometry and dimensions, aside from the
 ones that really matter for the purposed of matching with the [MBDyn][3] model,
 are arbitrarily guessed... Anyway, it will serve our purposes fine!
 
-You can also find the CAD assembly on [Onshape][onshape] at [This link][onshape_puma]: 
+You can also find the CAD assembly on [Onshape][onshape] at [this link][onshape_puma]: 
 you are free to copy, share, export and build upon the model under the terms of the 
 [CC Share Alike licence][CCPL].
 
