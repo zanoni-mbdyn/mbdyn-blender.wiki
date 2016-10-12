@@ -195,6 +195,11 @@ of the PUMA rotor head is provided. Well, actually the model provided is that of
 a *PUMA-like* rotor head, since both geometry and dimensions, aside from the
 ones that really matter for the purposed of matching with the [MBDyn][3] model,
 are arbitrarily guessed... Anyway, it will serve our purposes fine!
+
+You can also find the CAD assembly on [Onshape][onshape] at [This link][onshape_puma]: 
+you are free to copy, share, export and build upon the model under the terms of the 
+[CC Share Alike licence][CCPL].
+
 - - -
 [![Rotor head CAD assembly][cad]][cad]
 - - -
@@ -368,6 +373,8 @@ interested and I'll share the final .blend file.
   [6]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Beams
   [7]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rod-Joints
   [8]: http://www.airfoiltools.com
+  [onshape]: http://www.onshape.com/
+  [CCPL]: https://creativecommons.org/licenses/by-sa/3.0/
   [empties]: images/tutorials/puma/nodes_empties.png "MBDyn nodes imported as empties"
   [beams]: images/tutorials/puma/beams.png "MBDyn beams imported as NURBS curves"
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
@@ -378,6 +385,7 @@ interested and I'll share the final .blend file.
   [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
   [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
   [cad]: images/tutorials/puma/cad.png "Rotor head CAD assembly"
+  [onshape_puma]: https://cad.onshape.com/documents/f252beff6ccca06b7b776d85/w/05312d5fce8aa65a7ee4de15/e/1654fc0a2361d3ff0aa15a30
   [swashplate]: images/tutorials/puma/swashplate.png "Swashplate mesh object correctly positioned"
   [lag_hinge]: images/tutorials/puma/lag_hinge.png "Lag hinge mesh object"
   [lag_hinges]: images/tutorials/puma/lag_hinges_final.png "All 4 lag hinge meshes in the correct positions"
