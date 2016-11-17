@@ -1,8 +1,14 @@
 # Basic Installation
 The basic installation of the add-on is very simple. Download the repository as a
 `.zip` file using the **Download ZIP** button at the top right of the repository
-[main page](https://github.com/zanoni-mbdyn/mbdyn-blender). In
-[Blender](http://www.blender.org/), go to `File -> User Preferences -> Add-ons`
+[main page](https://github.com/zanoni-mbdyn/mbdyn-blender). 
+
+> NOTE: please check that the current active branch is "master", unless you are
+> an MBDyn developer with access to the bleeding edge repository. The "testing"
+> version of this addon might rely on MBDyn features that are not already committed
+> to the current public release.
+
+In [Blender](http://www.blender.org/), go to `File -> User Preferences -> Add-ons`
 and then click on the `Install from File...` button and locate the `.zip` file
 that you have downloaded. The add-on will be shown under the `Animation`
 category. You will have to activate it in the usual way, by clicking on the
