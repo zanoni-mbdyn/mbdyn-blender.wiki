@@ -18,8 +18,11 @@ checkbox on the right.
 > is not installed, please follow the instructions below to install `pip`, if
 > it is not already present in your system, and then install `numpy` with
 >
-> `# pip install numpy `
+> `# pip install numpy`
 >
+> or
+>
+> `# pip3 install numpy`
 
 ---
 ![User preferences panel of Blender --- Add-ons tab](images/blender_user_pref_1.png)
