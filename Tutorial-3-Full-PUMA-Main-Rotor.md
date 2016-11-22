@@ -7,7 +7,7 @@ section), while the model that we will be using is distributed with the
 **mbdyn-blender** add-on, in the `tests/puma_rotor` directory of the repository.
 
 ## Simulate the model and locate the results file
-The files main input file for the model is called `puma-4blade-elastic`.
+The main input file for the model is called `puma-4blade-elastic`.
 As was the case in the [helicopter blade analysis tutorial][5], the NetCDF
 output is enabled by activating the related option in the `control data`
 section of the input file
