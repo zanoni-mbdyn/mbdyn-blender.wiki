@@ -81,14 +81,14 @@ space.
 
 The model's base structure is already evident: if you'd so like, you can animate
 the scene by pressing on `Animate scene` in the Tool Panel. The output of the
-simulation consists in 2501 steps, that can take some time to load. Setting the
-frequency to some around 10 (i.e. to animate one frame every 10 simulated steps)
-will result in a manageable number of frames. If you'd like to output the final
-result in a movie, keep in mind that you should instead select a frequency
-according to the framerate of the movie. Standard framerates are 24, 25 or 29.97
-fps, so (considering that the final time of the simulation is 4.5 seconds), you
-should set the frequency to `2501/(4.5*24) = 23`, `2501/(4.5*25) = 22` or
-`2501/(4.5*29.97)` = 18, respectively.
+simulation consists in 2501 steps, that can take quite a bit of time to load. 
+Setting the frequency to something around 10 (i.e. to animate one frame every 
+10 simulated steps) will result in a manageable number of frames. 
+If you want to output the final result in a video file, keep in mind that you should 
+instead select a frequency according to the framerate of the movie. 
+Standard framerates are 24, 25 or 29.97 fps, so (considering that the final time 
+of the simulation is 4.5 seconds), you should set the frequency to 
+`2501/(4.5*24) = 23`, `2501/(4.5*25) = 22` or `2501/(4.5*29.97)` = 18, respectively.
 
 ## 'Dressing up' the model
 Ok so now it is time to *dress up* the model, to make it look a bit more like an
