@@ -7,7 +7,7 @@ section), while the model that we will be using is distributed with the
 **mbdyn-blender** add-on, in the `tests/puma_rotor` directory of the repository.
 
 ## Simulate the model and locate the results file
-The files main input file for the model is called `puma-4blade-elastic`.
+The main input file for the model is called `puma-4blade-elastic`.
 As was the case in the [helicopter blade analysis tutorial][5], the NetCDF
 output is enabled by activating the related option in the `control data`
 section of the input file
@@ -81,14 +81,14 @@ space.
 
 The model's base structure is already evident: if you'd so like, you can animate
 the scene by pressing on `Animate scene` in the Tool Panel. The output of the
-simulation consists in 2501 steps, that can take some time to load. Setting the
-frequency to some around 10 (i.e. to animate one frame every 10 simulated steps)
-will result in a manageable number of frames. If you'd like to output the final
-result in a movie, keep in mind that you should instead select a frequency
-according to the framerate of the movie. Standard framerates are 24, 25 or 29.97
-fps, so (considering that the final time of the simulation is 4.5 seconds), you
-should set the frequency to `2501/(4.5*24) = 23`, `2501/(4.5*25) = 22` or
-`2501/(4.5*29.97)` = 18, respectively.
+simulation consists in 2501 steps, that can take quite a bit of time to load. 
+Setting the frequency to something around 10 (i.e. to animate one frame every 
+10 simulated steps) will result in a manageable number of frames. 
+If you want to output the final result in a video file, keep in mind that you should 
+instead select a frequency according to the framerate of the movie. 
+Standard framerates are 24, 25 or 29.97 fps, so (considering that the final time 
+of the simulation is 4.5 seconds), you should set the frequency to 
+`2501/(4.5*24) = 23`, `2501/(4.5*25) = 22` or `2501/(4.5*29.97)` = 18, respectively.
 
 ## 'Dressing up' the model
 Ok so now it is time to *dress up* the model, to make it look a bit more like an
@@ -195,6 +195,11 @@ of the PUMA rotor head is provided. Well, actually the model provided is that of
 a *PUMA-like* rotor head, since both geometry and dimensions, aside from the
 ones that really matter for the purposed of matching with the [MBDyn][3] model,
 are arbitrarily guessed... Anyway, it will serve our purposes fine!
+
+You can also find the CAD assembly on [Onshape][onshape] at [this link][onshape_puma]: 
+you are free to copy, share, export and build upon the model under the terms of the 
+[CC Share Alike licence][CCPL].
+
 - - -
 [![Rotor head CAD assembly][cad]][cad]
 - - -
@@ -339,7 +344,8 @@ cursor to its origin, then move the `hub` Object to the cursor. You should have
 to then move the mesh along the `Z` axis and rotate it about the same axis to
 mate it with the hinges and swashplate meshes: you'll find the correct position
 by matching the lag hinges with their seatings and the compass ball joints and
-their seatings. Don't forget to parent the `hub` Object to the `node_10300`
+their seatings. Don't forget to parent the `swashplate` Object to the `node_10300`
+Empty Axes Object and the `hub` Object to the `node_10100`
 Empty Axes Object, and you should get to something similar to this:
 - - -
 [![Rotor head full assembly][rotor_head]][rotor_head]
@@ -368,6 +374,8 @@ interested and I'll share the final .blend file.
   [6]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Beams
   [7]: https://github.com/zanoni-mbdyn/mbdyn-blender/wiki/Rod-Joints
   [8]: http://www.airfoiltools.com
+  [onshape]: http://www.onshape.com/
+  [CCPL]: https://creativecommons.org/licenses/by-sa/3.0/
   [empties]: images/tutorials/puma/nodes_empties.png "MBDyn nodes imported as empties"
   [beams]: images/tutorials/puma/beams.png "MBDyn beams imported as NURBS curves"
   [rods]: images/tutorials/puma/rods.png "MBDyn rod joints imported as 3D curves"
@@ -378,6 +386,7 @@ interested and I'll share the final .blend file.
   [taper]: images/tutorials/puma/taper.png "Taper profile for blade roots"
   [taper_applied]: images/tutorials/puma/taper_applied.png "Taper profile applied to root blade beams"
   [cad]: images/tutorials/puma/cad.png "Rotor head CAD assembly"
+  [onshape_puma]: https://cad.onshape.com/documents/f252beff6ccca06b7b776d85/w/05312d5fce8aa65a7ee4de15/e/1654fc0a2361d3ff0aa15a30
   [swashplate]: images/tutorials/puma/swashplate.png "Swashplate mesh object correctly positioned"
   [lag_hinge]: images/tutorials/puma/lag_hinge.png "Lag hinge mesh object"
   [lag_hinges]: images/tutorials/puma/lag_hinges_final.png "All 4 lag hinge meshes in the correct positions"

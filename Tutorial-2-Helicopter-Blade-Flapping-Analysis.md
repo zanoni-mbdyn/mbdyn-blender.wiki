@@ -35,7 +35,7 @@ and `bladeflap.log`.
 
 When the simulation has ended, fire up [Blender][4] and click on the `Select
 results file` button in the `MBDyn Importer` panel in the Animation Toolbar.
-The context will be switched and we'll be asked to locate the output file of the
+The context will be switched and you'll be asked to locate the output file of the
 simulation: either a `.nc` file, in the case of [NetCDF][2] binary output, or a
 `.mov` file, in the case we want to stick to the text output. The basename of
 the output files, in our case `bladeflap`, will be shown under the `Loaded
@@ -72,7 +72,7 @@ the simulation. Now we can import the beam element connecting `node_10`,
 `node_11` and `node_12`.
 
 # Importing the beam element
-You can import the 3-node beam element simply by clicking on the `Add element to
+You can import the 3-no:qde beam element simply by clicking on the `Add element to
 the scene` button in the MBDyn elements section of the Scene Properties panel,
 under the elements list. The 3-node beam element will be imported as a degree 2
 (order 3) NURBS curve, with control points tied to the motion of the Empties 
@@ -86,7 +86,8 @@ Tools][6] website (for example we're going to use the `NACA23012.dat` file avail
 [here][7] ) and clicking on the `Load profile (Selig)` button in the `MBDyn
 beam props` section of the Data Properties panel. Locate the profile file and
 load it. It will be automatically assigned to all compatible [Blender][4]
-Objects currently selected. In our case, to the `beam3_1` object.
+Objects currently selected. In our case, to the `beam3_1` object (please make
+sure that the object is actually selected before loading the profile).
 
 - - -
 [![3 node beam imported as NURBS curve][beamcv]][beamcv]
@@ -114,7 +115,7 @@ before applying them as a bevel.
 The final scene in this very simple tutorial looks like the following:
 
 - - -
-[![3 node beam with NACA23012 airfoil section][beamarif]][beamairf]
+[![3 node beam with NACA23012 airfoil section][beamairf]][beamairf]
 - - -
 
 *Happy simulations! :)*
