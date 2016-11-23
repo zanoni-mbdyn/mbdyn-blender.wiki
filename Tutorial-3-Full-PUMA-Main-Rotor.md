@@ -344,7 +344,8 @@ cursor to its origin, then move the `hub` Object to the cursor. You should have
 to then move the mesh along the `Z` axis and rotate it about the same axis to
 mate it with the hinges and swashplate meshes: you'll find the correct position
 by matching the lag hinges with their seatings and the compass ball joints and
-their seatings. Don't forget to parent the `hub` Object to the `node_10300`
+their seatings. Don't forget to parent the `swashplate` Object to the `node_10300`
+Empty Axes Object and the `hub` Object to the `node_10100`
 Empty Axes Object, and you should get to something similar to this:
 - - -
 [![Rotor head full assembly][rotor_head]][rotor_head]
