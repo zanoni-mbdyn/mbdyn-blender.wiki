@@ -36,6 +36,42 @@ All notable changes to this project will be documented in this file
 NOTE: this changelog has been added upon the release of version 1.3
 	of the addon. Previous changes are untracked.
 
+## [1.4.0] - 2016-05-09
+
+### Added
+- Support for beam2, beam3, shell4 elements
+- Support for NetCDF output
+- Plotting tools
+- Visualization of simulation time
+- Range import for nodes
+- Ability to import all elements of a ceirtain type together
+- Operator to load cross-section profiles for rod and beam elements
+- Wiki page with tutorials
+- Input [MBDyn](https://www.mbdyn.org) files for tutorials models in tests/ directory
+
+### Changed
+- Re-written animation function
+- String labels are now searched and loaded from the .log file
+- Menu panels re-styling with some labels changed, etc...
+- Written *skeleton* .py files for some elements 
+  (to be completed in future versions)
+
+### Fixed
+- Various small bugs in element import
+
+## [1.3.1] - 2015-12-30
+
+### Added
+- Selection of Blender object to be used for automatic import of nodes
+
+### Changed
+
+### Fixed
+- Bug in the import of orientation when matrix output is selected for
+  nodes;
+- Bug in re-parsing the log file after a model update;
+- Bug in the loading of an empty .mov file;
+
 ## [1.3.0] - 2015-12-10
 
 ### Added
@@ -61,39 +97,3 @@ NOTE: this changelog has been added upon the release of version 1.3
 ### Fixed
 - Bug in setting the correct rotation parametrization for nodes;
 - Various error and warning messages appearance
-
-## [1.3.1] - 2015-12-30
-
-### Added
-- Selection of Blender object to be used for automatic import of nodes
-
-### Changed
-
-### Fixed
-- Bug in the import of orientation when matrix output is selected for
-  nodes;
-- Bug in re-parsing the log file after a model update;
-- Bug in the loading of an empty .mov file;
-
-## [1.4.0] - 2016-05-09
-
-### Added
-- Support for beam2, beam3, shell4 elements
-- Support for NetCDF output
-- Plotting tools
-- Visualization of simulation time
-- Range import for nodes
-- Ability to import all elements of a ceirtain type together
-- Operator to load cross-section profiles for rod and beam elements
-- Wiki page with tutorials
-- Input [MBDyn](https://www.mbdyn.org) files for tutorials models in tests/ directory
-
-### Changed
-- Re-written animation function
-- String labels are now searched and loaded from the .log file
-- Menu panels re-styling with some labels changed, etc...
-- Written *skeleton* .py files for some elements 
-  (to be completed in future versions)
-
-### Fixed
-- Various small bugs in element import
